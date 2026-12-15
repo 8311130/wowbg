@@ -59,6 +59,7 @@
 ```text
 .
 ├── README.md                      # 项目说明（本文件）
+├── LICENSE                        # MIT 许可证
 ├── .gitignore
 ├── docs/
 │   └── screenshots/               # README 用截图
@@ -126,3 +127,7 @@ run_alert_debug.bat --selftest
 
 - 便携运行时：Python 3.13.12 Windows embeddable package (64-bit)，来自 python.org，遵循 Python Software Foundation License（见 `wow_queue_alert/runtime/LICENSE.txt`）。
 - 其余仅使用 Windows 系统 API（`user32 / gdi32 / kernel32 / shell32 / comdlg32 / winmm`）及 Python 标准库，无第三方 Python 包。
+
+## 许可证
+
+本项目基于 [MIT License](LICENSE) 开源，Copyright (c) 2026 上山吃老虎。
