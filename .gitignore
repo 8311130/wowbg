@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 程序运行时生成的用户配置与自定义提示音
+wow_queue_alert/settings.json
+wow_queue_alert/settings.json.tmp
+wow_queue_alert/alarm_custom.*
+
+# 自测生成的截图与日志
+selftest_*.bmp
+wow_queue_alert/selftest_*.bmp
+st_log.txt
+*.log
+
+# 本地开发辅助 / 探针，非运行依赖
+wow_flash_probe/
+
+# WorkBuddy 本地工作区数据
+.workbuddy/
